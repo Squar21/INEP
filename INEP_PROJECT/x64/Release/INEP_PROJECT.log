@@ -1,0 +1,60 @@
+﻿  CercadoraCapitol.cpp
+  CercadoraContingut.cpp
+  CercadoraRelacionat.cpp
+  CercadoraSerie.cpp
+  CercadoraTemporada.cpp
+  CercadoraPelicula.cpp
+  CercadoraVisualitzaPelicula.cpp
+  CercadoraVisualitzaCapitol.cpp
+  CUModificaUsuari.cpp
+  CUVisualitzarPeli.cpp
+  DTOCapitol.cpp
+  DTOPelicula.cpp
+  DTOSerie.cpp
+  DTOTemporada.cpp
+  DTOUsuari.cpp
+  DTOVisualitzacioCapitol.cpp
+  DTOVisualitzacioPelicula.cpp
+  PassarelaCapitol.cpp
+  PassarelaContingut.cpp
+  PassarelaRelacionat.cpp
+  Compilando...
+  PassarelaSerie.cpp
+  PassarelaTemporada.cpp
+  PassarelaVisualitzaCapitol.cpp
+  TxConsultaCapitol.cpp
+  TxConsultaPelicula.cpp
+  TxConsultaPeliculesMesVistes.cpp
+  TxConsultarVisualitzacio.cpp
+  TxConsultaSerie.cpp
+  TxConsultaTemporada.cpp
+C:\Users\Manel\Documents\2n UNI\INEP\INEP_Massimo_PROJECT\TxConsultaTemporada.cpp(21,81): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
+  PassarelaPelicula.cpp
+  PassarelaVisualitzaPelicula.cpp
+  TxConsultaUltimesNovetats.cpp
+  TxConsultaUsuari.cpp
+  TxInfoVisualitzacions.cpp
+C:\Users\Manel\Documents\2n UNI\INEP\INEP_Massimo_PROJECT\TxInfoVisualitzacions.cpp(26,83): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\Manel\Documents\2n UNI\INEP\INEP_Massimo_PROJECT\TxInfoVisualitzacions.cpp(30,83): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
+  TxIniciSessio.cpp
+  CapaDePresentacio.cpp
+  CercadoraUsuari.cpp
+  ConnexioBD.cpp
+  SistemaGestionContinguts.cpp
+  PassarelaUsuari.cpp
+  Compilando...
+  PetitFlix.cpp
+  TxEsborrarUsuari.cpp
+  TxProperesEstrenes.cpp
+  TxRegistrarUsuari.cpp
+  TxTancaSessio.cpp
+  CUVisualitzarCapitol.cpp
+  TxVisualitzaCapitol.cpp
+  TxPeliculesRelacionades.cpp
+  Generando código
+  Previous IPDB not found, fall back to full compilation.
+C:\Users\Manel\Documents\2n UNI\INEP\INEP_Massimo_PROJECT\TxConsultaSerie.cpp(49): warning C4715: 'TxConsultaSerie::obtenirEdatMinima': no todas las rutas de acceso de control devuelven un valor
+C:\Users\Manel\Documents\2n UNI\INEP\INEP_Massimo_PROJECT\TxConsultaPelicula.cpp(47): warning C4715: 'TxConsultaPelicula::obtenirEdatMinima': no todas las rutas de acceso de control devuelven un valor
+  All 2488 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Generación de código finalizada
+  INEP_PROJECT.vcxproj -> C:\Users\Manel\Documents\2n UNI\INEP\INEP_Massimo_PROJECT\x64\Release\INEP_PROJECT.exe
