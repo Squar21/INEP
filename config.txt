@@ -1,0 +1,4 @@
+servidor=********
+usuario=******
+password=*******
+database=*****
